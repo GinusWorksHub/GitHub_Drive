@@ -1,0 +1,8 @@
+Raccolta icone per ZimaOS — pacchetto 3 — GinusWorks
+Icone normalizzate a 512x512 PNG trasparente (ritaglio + margine uniforme).
+Varianti "-light": versioni chiare per sfondi scuri.
+
+Fonti:
+- homarr-labs/dashboard-icons  https://github.com/homarr-labs/dashboard-icons  (licenza Apache-2.0)
+- selfhst/icons                https://github.com/selfhst/icons                (licenza CC BY 4.0)
+Loghi e marchi appartengono ai rispettivi proprietari; uso personale per identificare le app.
